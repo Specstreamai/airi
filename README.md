@@ -194,6 +194,7 @@ Therefore, this project, AIRI, offers another possibility here: **let you own yo
 - [DevLog @ 2025.08.01: Streaming text animation and grapheme clusters](https://airi.moeru.ai/docs/en/blog/DevLog-2025.08.01/) - August 1, 2025
 - [DevLog @ 2025.07.18: Rethinking airi-factorio with Factorio Learning Environment](https://airi.moeru.ai/docs/en/blog/DevLog-2025.07.18/) - July 18, 2025
 - [DreamLog 0x1: The backstory of Project AIRI](https://airi.moeru.ai/docs/en/blog/DreamLog-0x1/) - June 16, 2025
+- [SpecStream MCP Server](https://specstream.ai/docs) : Live web search, URL extraction, and 17M+ structured CSV datasets with verifiable source URLs over MCP and REST.
 - More on the [documentation site](https://airi.moeru.ai/docs/en/)
 
 ## What's So Special About This Project?
